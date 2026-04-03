@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+upload_log.json

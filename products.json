@@ -1,0 +1,31 @@
+[
+  {
+    "title": "範例-碎花雪紡連衣裙",
+    "body_html": "<p>輕柔雪紡材質，碎花設計，適合春夏穿搭。</p><p>衣長120 胸圍88-96 腰圍70-82</p>",
+    "variants": [
+      {
+        "price": "680",
+        "sku": "DRESS-FLORAL-F",
+        "inventory_management": "easystore",
+        "inventory_quantity": 20
+      }
+    ],
+    "images": [
+      {
+        "src": "https://via.placeholder.com/800x800.jpg?text=Sample"
+      }
+    ]
+  },
+  {
+    "title": "範例-素色棉麻寬褲",
+    "body_html": "<p>棉麻混紡，透氣舒適，鬆緊腰設計。</p><p>褲長98 腰圍60-84 臀圍90-108</p>",
+    "variants": [
+      {
+        "price": "520",
+        "sku": "PANTS-LINEN-F",
+        "inventory_management": "easystore",
+        "inventory_quantity": 15
+      }
+    ]
+  }
+]
